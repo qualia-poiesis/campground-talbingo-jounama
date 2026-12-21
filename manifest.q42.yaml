@@ -26,3 +26,13 @@ artifacts:
   primary_10d: "dist/campground-talbingo-jounama-pbr.10d"
   gtop_q42: "dist/campground-talbingo-jounama-gtop.q42"
   lore_q42: "dist/artefact.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:cd5f611068101768b4d04181ca4cd98713931ff68c1be1b7348ba05022858440"
+  pre_upgrade_sha256: "cd5f611068101768b4d04181ca4cd98713931ff68c1be1b7348ba05022858440"
