@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 72640,
-    "path": "\\\\?\\C:\\github\\poiesis\\campground-talbingo-jounama\\dist\\campground-talbingo-jounama.10d",
+    "path": "\\/?/<workspace>/poiesis/campground-talbingo-jounama/dist/campground-talbingo-jounama.10d",
     "sha256": "e4b830a8cd67d2a134b2037ab8b50fd70d63a600ed6436e94128e0b3bbbced62"
   },
   "textures": {
