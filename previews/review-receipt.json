@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 577024,
-    "path": "\\\\?\\C:\\github\\poiesis\\campground-talbingo-jounama\\dist\\campground-talbingo-jounama.10d",
+    "path": "campground-talbingo-jounama/dist/campground-talbingo-jounama.10d",
     "sha256": "681f1922189e4dcdd98a890a7ffb6504d7ed4a5da804badb439554aeafdfaa2e"
   },
   "textures": {
     "asset_key": "outputs/campground-talbingo-jounama.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\campground-talbingo-jounama\\dist\\campground-talbingo-jounama.hmc",
+    "hmc_path": "campground-talbingo-jounama/dist/campground-talbingo-jounama.hmc",
     "hmc_sha256": "427b9a4d60c06fb476bc1af785ce1b4c13781fafaac4338223f801a236700421",
     "requested": 0,
     "resident": 0
